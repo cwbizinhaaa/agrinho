@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agro Forte, Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <h1>EcoFarm Simulator</h1>
+            <p class="subtitle">Agro Forte, Futuro Sustentável</p>
+        </header>
+
+        <section class="dashboard">
+            <div class="stat-card">
+                <h3>Produção Total</h3>
+                <p id="prod-display">0 / 10000 toneladas</p>
+                <div class="progress-bar"><div id="prod-bar" style="width: 0%;"></div></div>
+            </div>
+            <div class="stat-card">
+                <h3>Impacto Ambiental</h3>
+                <p id="env-display">0%</p>
+                <div class="progress-bar alert"><div id="env-bar" style="width: 0%; background-color: #e74c3c;"></div></div>
+            </div>
+            <div class="stat-card">
+                <h3>Fundos (EcoMoedas)</h3>
+                <p id="funds-display">$150</p>
+            </div>
+        </section>
+
+        <main class="game-core">
+            <div class="action-zone">
+                <button id="harvest-btn" class="main-clicker">
+                    🌾<br>Colher Safra<br><span class="btn-sub">(+10 Prod / +1% Impacto)</span>
+                </button>
+            </div>
+
+            <div class="upgrade-zone">
+                <h2>Tecnologias e Melhorias</h2>
+                
+                <div class="upgrade-item">
+                    <div class="upgrade-info">
+                        <strong>Irrigação Gota a Gota</strong>
+                        <span>Custo: $50 | Reduz impacto do clique em 0.1%</span>
+                    </div>
+                    <button id="up-irrigation" class="buy-btn">Comprar</button>
+                </div>
+
+                <div class="upgrade-item">
+                    <div class="upgrade-info">
+                        <strong>Biofertilizantes</strong>
+                        <span>Custo: $150 | Produção Automática: +10/s (+10% Impacto/s)</span>
+                    </div>
+                    <button id="up-fertilizer" class="buy-btn">Comprar</button>
+                </div>
+
+                <div class="upgrade-item">
+                    <div class="upgrade-info">
+                        <strong>Reflorestamento Ativo</strong>
+                        <span>Custo: $100 | Limpa o Meio Ambiente: -15% de Impacto</span>
+                    </div>
+                    <button id="up-reforest" class="buy-btn">Contratar</button>
+                </div>
+
+                <div class="upgrade-item">
+                    <div class="upgrade-info">
+                        <strong>Painéis Solares na Fazenda</strong>
+                        <span>Custo: $200 | Produção Automática limpa: +60/s (Sem impacto!)</span>
+                    </div>
+                    <button id="up-solar" class="buy-btn">Comprar</button>
+                </div>
+            </div>
+        </main>
+
+        <div id="overlay" class="overlay hidden">
+            <div class="modal">
+                <h2 id="modal-title">Fim de Jogo</h2>
+                <p id="modal-text">Mensagem</p>
+                <button id="restart-btn">Jogar Novamente</button>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
